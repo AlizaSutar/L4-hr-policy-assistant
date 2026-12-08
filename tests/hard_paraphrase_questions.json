@@ -1,0 +1,19 @@
+[
+ {"question": "What do I get every month towards my net connection at my flat?", "section": "5.3", "must_include": []},
+ {"question": "My rating was low; within how many days can I ask for a fresh look?", "section": "13.2", "must_include": ["15"]},
+ {"question": "Up to what amount can I spend to set up a desk at my house?", "section": "5.5", "must_include": ["6000"]},
+ {"question": "Which day must everyone be physically present at the office?", "section": "5.1", "must_include": ["tuesday"]},
+ {"question": "What happens to my pay if I take more days off than I am entitled to?", "section": "4.8", "must_include": []},
+ {"question": "How soon after I leave do I receive my last payment from the company?", "section": "8.3", "must_include": ["30"]},
+ {"question": "Who looks after complaints about harassment at work?", "section": "12.3", "must_include": []},
+ {"question": "Can I take a second job on the side?", "section": "12.2", "must_include": []},
+ {"question": "How much do I pay if my access badge goes missing?", "section": "19.1", "must_include": ["300"]},
+ {"question": "What is the earliest I can apply for a different role inside the company?", "section": "18.3", "must_include": ["12"]},
+ {"question": "Are there parking facilities for bicycles at the office?", "section": "24.2", "must_include": []},
+ {"question": "How many hours of training am I expected to finish every year?", "section": "18.1", "must_include": ["40"]},
+ {"question": "What is the most I can claim monthly when I have no receipts?", "section": "7.2", "must_include": ["1500"]},
+ {"question": "Will the company pay my child's school fees?", "section": null, "must_include": []},
+ {"question": "Is there a sports club or swimming pool at the office?", "section": null, "must_include": []},
+ {"question": "What is the rule about smoking inside the building?", "section": null, "must_include": []},
+ {"question": "How many days off do I get when I shift my house to another city?", "section": null, "must_include": []}
+]

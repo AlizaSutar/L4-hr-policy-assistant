@@ -1,0 +1,7 @@
+data/handbook.md
+data/sample_qa.json
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
